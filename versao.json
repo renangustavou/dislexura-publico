@@ -1,1 +1,1 @@
-{"versao": 26, "nome": "0.1.26", "sha256": "c13f20551f9970993bec53c68a49cf1df8f28d8c6adc1062ee93965fd7985722", "novidades": "Mangá: agora o app acha quadros inclinados, sem margem e com calha preta, e lê yonkoma por coluna. Deixe Sentido em Mangá."}
+{"versao": 27, "nome": "0.1.27", "sha256": "d4ac58e468a32361dd5ae9e6d6ef4f1bb7e297b3c56fd098b8827f21b0e80dc0", "novidades": "O widget mostra a última leitura, livro ou HQ. Na HQ, aparece o quadro onde você parou. A barra de progresso foi corrigida."}
