@@ -1,1 +1,1 @@
-{"versao": 27, "nome": "0.1.27", "sha256": "d4ac58e468a32361dd5ae9e6d6ef4f1bb7e297b3c56fd098b8827f21b0e80dc0", "novidades": "O widget mostra a última leitura, livro ou HQ. Na HQ, aparece o quadro onde você parou. A barra de progresso foi corrigida."}
+{"versao": 28, "nome": "0.1.28", "sha256": "e013c03154944ecbfd4351794b077f61ff20d67c60cfecb691d226beeb8ae5d8", "novidades": "As coleções se montam sozinhas e HQ sem par aparece com o próprio nome. Mangás com quadros colados agora se dividem. Nitidez para scans ruins, no topo da leitura."}
